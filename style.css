@@ -1,0 +1,383 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+ }
+ body{
+    background: black;
+ }
+ header{
+    background-color: rgb(17, 25, 25);
+ }
+
+ .container{
+    max-width: 1240px;
+    width: 100%;
+    margin: 0 auto;
+     
+ }
+ .header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    
+    
+ }
+ .header h1{
+    color: blue;
+ }
+ .header ul{
+    list-style: none;
+     display: flex;
+     gap:50px;
+  }
+  .header a{
+    text-decoration: none;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color:#1f2e35cc;
+    display: flex;
+    align-items: center;
+    gap:8px;
+    color:white;
+ 
+ }
+ .header button{ 
+font-weight: 600;
+font-size: 16px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding: 15px 30px;
+color:white;
+background: #3A68B8;
+border-radius: 5px;
+
+ }
+ /* Hero*/
+ #hero{
+     background-color: rgb(13, 14, 14);
+ }
+ .hero{
+    display: flex;
+    justify-content: space-around;
+    gap:114px;
+  
+ }
+ .hero>.talk>.p1{ 
+font-weight: 600;
+font-size: 18px; 
+line-height: 160%;
+letter-spacing: 0%;
+text-transform: uppercase;
+color: #3A68B8;
+padding-top: 160px;
+
+
+ }
+ .hero h1{ 
+font-weight: 800;
+font-size: 55px; 
+line-height: 130%;
+letter-spacing: 0%;
+color:white;
+padding: 10px 0 40px;
+
+ }
+ .hero p{ 
+font-weight: 600;
+font-size: 18px; 
+line-height: 160%;
+letter-spacing: 0%;
+color: #FFFFFF;
+padding-bottom: 50px;
+}
+ .talk>.button2{ 
+font-weight: 600;
+font-size: 20px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding: 15px 30px;
+background: #3A68B8;
+border:none;
+border-radius: 5px;
+color:white;
+height: 57px;
+margin-left: 20px;  
+ 
+  }
+ 
+
+
+
+.hero button{ 
+font-weight: 600;
+font-size: 20px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding: 15px 30px;
+background: #3A68B8;
+border:none;
+border-radius: 5px;
+color:white;
+height: 57px;                                                                    
+
+} 
+
+.container img{
+    padding:89px 0 99px;
+}
+/*</ Hero>*/
+
+/* Hero2*/
+.hero2{
+    display: flex;
+    justify-content: space-around;
+   
+    gap:68px;
+}
+.hero2 h1{ 
+font-weight: 700;
+font-size: 40px; 
+line-height: 130%;
+letter-spacing: 0%;
+color: white;
+padding-bottom: 30px;
+
+
+}
+.hero2 p {
+    font-weight: 500px;
+    font-size: 18px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    color:#FFFFFF;
+    padding-bottom: 50px;
+    
+
+}
+.hero2>.talk{
+    padding: 308px 0 347px;
+}
+.hero2 button{
+    font-weight: 500;
+    font-size:27px;
+    line-height: 130%;
+    letter-spacing: 0%;
+    padding: 15px 30px;
+    color:#FFFFFF;
+    background: #3A68B8;
+border:none;
+border-radius: 5px;
+
+}
+/* </hero2>*/
+
+/* <hero3>*/
+ .hero3{
+   display: flex;
+   flex-wrap:nowrap;
+   gap:30px;
+ }
+
+.box {
+   border: 2px solid black;
+   border-radius: 10px;
+   background-color: rgb(13, 14, 14);
+   text-align: center;
+   color: #FFFFFF;
+ 
+}
+
+.box img {
+   margin-bottom: 20px;
+   padding: 47px 145px;
+}
+
+.box h1 {
+   font-weight: 700;
+   font-size: 25px;
+   line-height: 1.2;
+   letter-spacing: 0%;
+   text-align: center;
+   margin-bottom: 20px;
+   padding: 47px 30px 30px;
+}
+
+.box p {
+   line-height: 1.5;
+   text-align: center;
+   padding: 30px;
+
+}
+/* </hero3>*/
+
+/* <hero4>*/
+.hero4{
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   color: #FFFFFF; 
+}
+.text h1{
+   font-weight: 700;
+   font-size: 40px;
+   line-height: 130%;
+   letter-spacing: 0%;
+   padding-bottom: 40px;
+}
+.text1{ 
+   font-weight: 600;
+   font-size: 16px; 
+   line-height: 160%;
+   letter-spacing: 0%;
+   padding-bottom: 20px;
+   
+}
+ .text2{
+   font-weight: 600;
+   font-size: 16px;
+   line-height: 160%;
+   letter-spacing: 0%;
+   padding-bottom: 20px;
+ }
+ .text3{
+   font-weight: 600;
+   font-size: 16px;
+   line-height: 160%;
+   letter-spacing: 0%;
+   padding-bottom: 20px;
+ }
+ .text4{
+   font-weight: 600;
+   font-size: 16px;
+   line-height: 160%;
+   letter-spacing: 0%;
+ }
+ .footer{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   gap: 32px;
+   margin: 100px 0 148px;
+ }
+ .footer-image{
+   display: flex;
+   flex-direction: column;
+   align-items: start;
+   gap: 10px
+}
+.footer-image img{
+   padding: 0;
+}
+ 
+ .block1 p{
+font-family: Circular Std;
+font-weight: 450;
+font-size: 14px; 
+line-height: 100%;
+letter-spacing: 0%;
+color:#e6e1e1;
+padding-bottom: 37px;
+ }
+ 
+ .block1 h3 {
+width: 284px;
+height: 18px;  
+border-width: 1px;  
+color: #FFFFFF; 
+
+}
+
+.block2  h3{
+font-family: Circular Std;
+font-weight: 500;
+font-size: 16px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding:  20px 0 32px;
+color: #FFFFFF;
+
+}
+.block2 p{
+font-family: Circular Std;
+font-weight: 450;
+font-size: 14px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding-bottom: 20px;
+color: #ffffffd4;
+}
+.block3 h3{ 
+font-family: Circular Std;
+font-weight: 500;
+font-size: 16px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding:  20px 0 32px 6px;
+color: #FFFFFF; 
+}
+.block3 p{
+font-family: Circular Std;
+font-weight: 450;
+font-size: 14px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding-bottom: 20px;
+color: #ffffffd4;
+}
+.block4 h3{ 
+font-family: Circular Std;
+font-weight: 500;
+font-size: 16px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding:  20px 0 32px 6px;
+color: #FFFFFF; 
+}
+.block4 p{
+font-family: Circular Std;
+font-weight: 450;
+font-size: 14px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding-bottom: 20px;
+color: #ffffffd4;
+}
+
+ 
+.block5 h3{
+font-family: Circular Std;
+font-weight: 500;
+font-size: 16px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding:  20px 0 32px 6px;
+color: #FFFFFF;
+}
+.block5 p{
+font-family: Circular Std;
+font-weight: 450;
+font-size: 14px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding-bottom: 29px;
+color: #ffffffd4;
+}
+.block5 h6{
+font-family: Circular Std;
+font-weight: 500;
+font-size: 14px; 
+line-height: 100%;
+letter-spacing: 0%;
+padding-bottom: 21px;
+color: #FFFFFF;
+
+}
+.block5 .icons{
+   padding-bottom: 52px;
+}
+ 
